@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-09T19:55:40+00:00",
+ "updated": "2026-12-10T03:51:17+00:00",
  "quotes": {
   "AAPL": {
-   "price": 350.151,
+   "price": 352.27,
    "ccy": "USD",
    "src": "yahoo"
   },
   "GOOG": {
-   "price": 277.94,
+   "price": 278.59,
    "ccy": "USD",
    "src": "yahoo"
   },
   "AMZN": {
-   "price": 257.1,
+   "price": 257.55,
    "ccy": "USD",
    "src": "yahoo"
   },
   "CEG": {
-   "price": 239.64,
+   "price": 242.32,
    "ccy": "USD",
    "src": "yahoo"
   },
   "VRT": {
-   "price": 183.58,
+   "price": 185.03,
    "ccy": "USD",
    "src": "yahoo"
   },
   "BRK-B": {
-   "price": 570.47,
+   "price": 571.49,
    "ccy": "USD",
    "src": "yahoo"
   },
