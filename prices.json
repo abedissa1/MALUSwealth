@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:46:54+00:00",
+ "updated": "2026-12-22T13:27:26+00:00",
  "quotes": {
   "AAPL": {
    "price": 342.01,
@@ -8,6 +8,11 @@
   },
   "GOOG": {
    "price": 285.87,
+   "ccy": "USD",
+   "src": "yahoo"
+  },
+  "AMZN": {
+   "price": 269.62,
    "ccy": "USD",
    "src": "yahoo"
   },
@@ -27,7 +32,7 @@
    "src": "yahoo"
   },
   "SPY5.L": {
-   "price": 732.07,
+   "price": 729.21,
    "ccy": "USD",
    "src": "yahoo"
   }
