@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:04:58+00:00",
+ "updated": "2026-12-23T13:03:54+00:00",
  "quotes": {
   "AAPL": {
    "price": 341.54,
@@ -32,7 +32,7 @@
    "src": "yahoo"
   },
   "SPY5.L": {
-   "price": 728.115,
+   "price": 732.1,
    "ccy": "USD",
    "src": "yahoo"
   }
